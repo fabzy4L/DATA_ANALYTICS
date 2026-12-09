@@ -5,6 +5,8 @@
 ![Bioconductor](https://img.shields.io/badge/Bioconductor-biomaRt-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
+The JavaScript version now lives in its own repo: [fabzy4L/snp-annotator](https://github.com/fabzy4L/snp-annotator). This folder keeps the original R Shiny app.
+
 ## Overview
 
 The Genomics Tools SNP Annotation App is an interactive R Shiny application that queries the Ensembl BioMart database in real time to annotate a user-provided list of Reference SNP IDs (RSIDs) with clinically and biologically relevant metadata. For each RSID, the app retrieves the reference allele, observed alleles, chromosome location, minor allele identity, minor allele frequency (MAF), associated gene name, and linked ClinVar phenotype descriptions — all without requiring the user to write a single line of code. Results are presented in a color-coded, searchable, and filterable data table, with a one-click option to export the annotated dataset as a CSV file for downstream analysis.

@@ -41,3 +41,10 @@ bioinformatics/proteomics/dfc_*.csv
 bioinformatics/proteomics/.RData
 bioinformatics/proteomics/LUMINEX.docx
 bioinformatics/proteomics/R_PROJECT/LUMINEX.nb.html
+
+# Personal genotype data, kept on disk only (removed from history 2026-12-09)
+certificates/biocode/data/raw/Mygene.csv
+certificates/biocode/analysis/notebooks/My DNA.nb.html
+bioinformatics/dna_analysis/.RData
+bioinformatics/snp_annotator/legacy/.RData
+bioinformatics/snp_annotator/legacy/.Rhistory
